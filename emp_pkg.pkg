@@ -1,0 +1,17 @@
+---employee related changes
+CREATE OR REPLACE PACKAGE emp_pkg AS
+
+  -- Insert a new employee
+  PROCEDURE add_employee (
+    p_emp_id    IN NUMBER,
+    p_emp_name  IN VARCHAR2,
+    p_salary    IN NUMBER
+  );
+
+  -- Get employee salary
+  FUNCTION get_salary (
+    p_emp_id IN NUMBER
+  ) RETURN NUMBER;
+
+END emp_pkg;
+/
